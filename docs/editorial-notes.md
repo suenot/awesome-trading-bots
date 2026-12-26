@@ -45,6 +45,8 @@ First version. Links were opened with a plain request and, where a site blocks t
 
 Moved here from proposals to [Awesome Crypto Trading](https://github.com/suenot/awesome-crypto-trading): SolHorizon, Tridrift, NeuPortal, CryptoBot Pro and OctoBot.
 
+Moved here from a proposal to [Awesome Trading Terminal](https://github.com/suenot/awesome-trading-terminal): the exchange API latency data of NoctHost. The entry links the repository with the data and the script, not the page of the hosting company. The contributing guide now names open data.
+
 Left out:
 
 - Zenbot, Gekko, Kelp and Polymarket Agents: archived.

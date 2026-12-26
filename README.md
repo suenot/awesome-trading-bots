@@ -153,6 +153,7 @@ Systems where a language model researches, decides or trades.
 - [CCXT](https://github.com/ccxt/ccxt) - One trading API for more than 100 crypto exchanges, in several languages.
 - [Alpaca](https://alpaca.markets/) - Brokerage with a trading API for US stocks, options and crypto.
 - [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python client for the Hyperliquid API.
+- [Exchange API Latency by City](https://github.com/DanielChernov7/exchange-latency) - Round-trip times from 21 cities to the APIs of six crypto exchanges, measured in November 2026, with the script to repeat the test.
 
 ## Safety
 
