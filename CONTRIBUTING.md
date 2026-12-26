@@ -4,7 +4,7 @@ Thanks for helping keep this list useful.
 
 ## What belongs here
 
-- A trading bot, a service that runs bots, a framework or library for building them, or safety material about them. Tools that only copy other traders go to [Awesome Copy Trading](https://github.com/suenot/awesome-copy-trading).
+- A trading bot, a service that runs bots, a framework or library for building them, open data that helps to run them, or safety material about them. Tools that only copy other traders go to [Awesome Copy Trading](https://github.com/suenot/awesome-copy-trading).
 - The product is live and usable today. Products that shut down, stopped updating or exist only as an announcement are not added.
 - Open-source projects have a license, a README that explains how to run them and a commit within the last 12 months.
 - Tools that ask for an API key or a private key get a closer look. Obfuscated code, unexplained network requests, copied repositories and promises of profit are reasons to reject an entry.
